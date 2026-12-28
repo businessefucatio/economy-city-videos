@@ -37,3 +37,6 @@ Copy the closest film in studio/examples and rewrite it. 110 (car funeral) and 1
 - Caption: under 40 characters, lower case, one emoji, says the odd thing without giving away the twist, and is TRUE. e.g. "what is he doing up there 👷". Tags: exactly 3: #storytime #truestory plus one topic (#money #cars #food #travel). Never #fyp or #viral.
 - YouTube title: under 70 characters, plain and curious. Thumb: a moment in milliseconds that looks strange, with no sign that spoils it.
 - It must print "link 200". This does not post anything: other tasks post it at its time.
+- More good models: 114 (home via Berlin: airfield, train station, map room, price boards, receipt) and 115 (silent album: recording studio, giant phone app, bedroom, stage with band).
+- Keep worlds at least 40 apart, also the small in-between ones: at 30 to 34 apart, a bus or stage from one world shows up inside the next.
+- White writing on yellow or light orange signs is hard to read: use C2410C for orange signs.

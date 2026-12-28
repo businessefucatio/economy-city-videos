@@ -1,0 +1,27 @@
+LINES=[
+("a","This man makes an album, with no music on it. Nothing. Just silence."),
+("b","Ten songs. All of them silent."),
+("w","And he's in a real band. They can actually play."),
+("c","He even gives them names. The first one's called Z. The next one's called Z Z."),
+("d","The last one has got ten Z's."),
+("e","Then he puts it online. On a real music app."),
+("f","And he asks people to play it. All night. While they're asleep."),
+("g","Is his microphone broken? Is it a joke? Did he forget to plug it in?"),
+("h","Nope. He says it's the most silent album ever recorded."),
+("i","And people actually do it."),
+("j","They go to bed. They press play. They hear nothing."),
+("k","And the next night, they do it all over again."),
+("l","Five million plays. Of nothing."),
+("m","See, the app pays you a tiny bit of money, every time somebody plays a song."),
+("n","But only if they listen for thirty seconds."),
+("o","So every silent song is about thirty one seconds long."),
+("p","One play is less than a penny. But a sleeping fan can play hundreds in one night."),
+("q","So the silence makes about twenty thousand dollars."),
+("r","After a few weeks, the app takes it down. They said it was clever, but it broke the rules."),
+("s","But they still paid the band."),
+("t","So what did he spend it on? A tour. With his band. And every fan got in for free."),
+("u","This is real. America, twenty fourteen."),
+("v","And this time, they did actually play some music."),
+]
+GAP=dict(a=.5,b=.55,w=.6,c=.5,d=.6,e=.5,f=.55,g=.6,h=.6,i=.5,j=.55,k=.6,l=.7,m=.5,n=.55,o=.6,p=.6,q=.7,r=.55,s=.65,t=.6,u=.5,v=.9)
+PRON=(("z","Z IY"),("z's","Z IY Z"),("album","AE L B AH M"),("app","AE P"),("microphone","M AY K R AH F OW N"),("online","AO N L AY N"))

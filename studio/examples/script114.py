@@ -1,0 +1,27 @@
+LINES=[
+("a","This man is going home to Essex. So he gets on a plane, to Germany."),
+("b","Home is that way. Germany is that way."),
+("c","The train home takes about three and a half hours. He's going to take thirteen."),
+("d","And nobody made him do it. He planned it all himself."),
+("e","So now he's in Berlin. He looks at the big famous gate."),
+("f","He goes on a free tour of a government building."),
+("g","Is he lost? Is he a spy? Did he fall asleep on the bus?"),
+("h","Nope. He's eating a sausage."),
+("i","Then a few hours later, he goes back to the airport, and flies back to England."),
+("j","He's gone a thousand miles out of his way."),
+("k","And the whole time, there was a normal train."),
+("l","People said, why would you do that?"),
+("m","See, he did look at the train home. It was forty seven pounds."),
+("n","For one train. With no sausage."),
+("o","So he looked at planes. The flight to Germany? Under twelve pounds."),
+("p","The flight back? Under ten."),
+("q","Two planes, for less than half the price of one train."),
+("r","So he adds up everything. The planes, the buses, even the sausage. Forty four pounds."),
+("s","By train, with lunch and a bus? Nearly fifty two."),
+("t","So he got a day out in Germany, and he still saved seven pounds seventy two."),
+("u","This is real. England, twenty sixteen."),
+("v","It took him thirteen hours. So he saved about sixty pence an hour."),
+("w","Would he do it again? He said, definitely."),
+]
+GAP=dict(a=.5,b=.55,c=.55,d=.5,e=.5,f=.5,g=.55,h=.7,i=.5,j=.5,k=.6,l=.6,m=.55,n=.65,o=.5,p=.55,q=.6,r=.55,s=.6,t=.65,u=.5,v=.6,w=.9)
+PRON=(("essex","EH S IH K S"),("berlin","B ER L IH N"),("germany","JH ER M AH N IY"),("sausage","S AO S IH JH"),("sandwich","S AE N D W IH CH"),("airport","EH R P AO R T"))
