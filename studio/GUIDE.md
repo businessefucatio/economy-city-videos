@@ -40,3 +40,5 @@ Copy the closest film in studio/examples and rewrite it. 110 (car funeral) and 1
 - More good models: 114 (home via Berlin: airfield, train station, map room, price boards, receipt) and 115 (silent album: recording studio, giant phone app, bedroom, stage with band).
 - Keep worlds at least 40 apart, also the small in-between ones: at 30 to 34 apart, a bus or stage from one world shows up inside the next.
 - White writing on yellow or light orange signs is hard to read: use C2410C for orange signs.
+- More good models: 116 (chimp painter: zoo, art gallery, ballet stage, newspaper desk) and 117 (cart of phones: scrolling street treadmill, giant map screens, office, crowd). Both use engine/auto.py: autocam([(start time, x, distance, look y), ...], END) builds the whole camera path, so no K_ list is needed. It also has chimp, brush, tube, banana, daub (messy painting) and easel.
+- Two lines set in the same world are smoother than jumping away for one line. A world visited for under 1 second is barely seen.

@@ -1,0 +1,27 @@
+LINES=[
+("a","This man gives a chimpanzee a paintbrush. And loads of paint."),
+("b","The chimp eats the paint."),
+("c","He really likes the blue. He eats whole tubes of it."),
+("d","But then, he starts painting. They say he painted the floor. And the zookeeper."),
+("e","And finally, he paints some pictures."),
+("f","They're a mess. They look like a chimp did them."),
+("g","Does the man bin them? Nope. He picks out the four best ones."),
+("h","He takes them to a real art gallery. And he hangs them on the wall."),
+("w","Right next to real paintings, by real people."),
+("i","Has he gone mad? Is he scared of the chimp? Did he eat the paint too?"),
+("j","Then the art experts turn up. They stare. They go, hmm."),
+("k","And they love it."),
+("l","One of them says, this artist is like a ballet dancer."),
+("m","This is the guy who ate the paint."),
+("n","So what's going on? See, the man works for a newspaper. And he's got a question."),
+("o","Can an art expert tell the difference, between modern art, and a chimp?"),
+("p","So he made up a fake name. A mystery artist, from France."),
+("q","Only one expert hates it. He says, only an ape could have done this."),
+("r","He means it as an insult. But he's the only one who got it right."),
+("s","Somebody even buys one. For ninety dollars."),
+("t","Then the man tells them the truth. Your new favourite artist lives in a zoo."),
+("u","This is real. Sweden, nineteen sixty four."),
+("v","So does the ballet guy say sorry? Nope. He says, it's still the best painting in the show."),
+]
+GAP=dict(w=.6,a=.5,b=.65,c=.55,d=.55,e=.5,f=.6,g=.55,h=.55,i=.65,j=.55,k=.65,l=.5,m=.7,n=.55,o=.6,p=.6,q=.6,r=.65,s=.6,t=.65,u=.55,v=.9)
+PRON=(("insult","IH N S AH L T"),("chimpanzee","CH IH M P AE N Z IY"),("chimp","CH IH M P"),("paintbrush","P EY N T B R AH SH"),("zookeeper","Z UW K IY P ER"),("gallery","G AE L ER IY"),("hmm","HH AH M"),("ballet","B AE L EY"),("ape","EY P"),("sweden","S W IY D AH N"),("favourite","F EY V R IH T"),("expert","EH K S P ER T"),("tubes","T UW B Z"),("dancer","D AE N S ER"))

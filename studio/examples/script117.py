@@ -1,0 +1,26 @@
+LINES=[
+("a","This man is pulling a little red cart, down an empty road."),
+("b","It squeaks. And it's completely full of phones."),
+("c","Ninety nine phones. And every single one is switched on."),
+("d","He borrowed some from his mates. And he hired the rest."),
+("e","He gets to the end of the road. And he turns round, and walks all the way back."),
+("f","Up and down. Up and down. For ages."),
+("g","Is he selling them? Is he taking them for a walk? Has he lost number one hundred?"),
+("h","And he can't stop. Because if he stops, it doesn't work."),
+("i","Now, somewhere else in the city, a driver looks at the map on his phone."),
+("j","And it says, there's a massive traffic jam."),
+("k","On that road. The empty one."),
+("l","See, when your phone is using the map, it tells the map how fast you're moving."),
+("m","So if loads of phones are crawling down one road, the map thinks, uh oh. Traffic."),
+("n","But it's not ninety nine cars. It's one bloke, with a cart."),
+("o","So on the map, the road goes from green, to red."),
+("p","And the map starts sending drivers a different way. To get round, him."),
+("q","He even did it right outside the map company's own office."),
+("r","So why? He says, people trust the map, without even thinking about it."),
+("s","And he got the idea in a big crowd. No cars at all. But the map said, traffic jam."),
+("t","This is real. Berlin. It was all over the news in twenty twenty."),
+("u","And the map company wasn't even cross. They said, we can tell a car from a motorbike."),
+("v","But we haven't quite cracked, the cart."),
+]
+GAP=dict(a=.5,b=.55,c=.55,d=.5,e=.5,f=.6,g=.6,h=.65,i=.5,j=.55,k=.65,l=.55,m=.6,n=.65,o=.6,p=.6,q=.6,r=.55,s=.6,t=.55,u=.5,v=.9)
+PRON=(("drivers","D R AY V ER Z"),("driver","D R AY V ER"),("wasn't","W AA Z AH N T"),("trust","T R AH S T"),("sending","S EH N D IH NG"),("squeaks","S K W IY K S"),("mates","M EY T S"),("bloke","B L OW K"),("berlin","B ER L IH N"),("motorbike","M OW T ER B AY K"),("massive","M AE S IH V"),("crawling","K R AO L IH NG"),("cart","K AA R T"),("uh","AH"),("company's","K AH M P AH N IY Z"),("hired","HH AY ER D"),("ages","EY JH IH Z"),("selling","S EH L IH NG"),("switched","S W IH CH T"))
