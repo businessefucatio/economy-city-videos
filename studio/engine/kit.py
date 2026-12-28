@@ -102,7 +102,8 @@ def arc():
     return add_mesh(V,F)
 # ---- textures
 import os
-FNT=next(p for p in ("/usr/share/fonts/truetype/google-fonts/Poppins-ExtraBold.ttf",os.path.join(os.path.dirname(os.path.realpath(__file__)),"..","fonts","Poppins-Bold.ttf")) if os.path.exists(p))
+_h=os.path.dirname(os.path.realpath(__file__))
+FNT=next(p for p in ("/usr/share/fonts/truetype/google-fonts/Poppins-ExtraBold.ttf",_h+"/../fonts/Poppins-Bold.ttf",_h+"/../../fonts/Poppins-Bold.ttf") if os.path.exists(p))
 FACE=skia.Typeface.MakeFromFile(FNT) or skia.Typeface.MakeFromFile(FNT.replace("ExtraBold","Bold"))
 def K(h): return skia.Color(int(h[0:2],16),int(h[2:4],16),int(h[4:6],16))
 def paint(h): return skia.Paint(AntiAlias=True,Color=K(h))
