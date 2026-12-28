@@ -114,3 +114,4 @@ USED STORIES. Never repeat one.
 114: This man wants to go home from Sheffield to Essex, so he flies via Berlin, has a sausage and a tour, and it's 7.72 pounds cheaper than the train. 13 hours. England 2016.
 115: This man and his band put a totally silent album on a music app, ten songs of 31 seconds, fans stream it while asleep, about 20,000 dollars, pays for a free tour. America 2014.
 116: This man gives a chimpanzee a paintbrush, hangs its four best paintings in a real art gallery under a fake French name, critics love it (like a ballet dancer), one says only an ape could have done this, one sells for 90 dollars. Sweden 1964.
+117: This man pulls a little red cart with 99 switched-on phones up and down an empty road, so the map app thinks it's a traffic jam and sends drivers another way. Berlin, in the news 2020.
