@@ -23,6 +23,10 @@ Copy the closest film in studio/examples and rewrite it. 110 (car funeral) and 1
 - Never give a label or plate a zero size (crash): scale with S(max(.05,g)). Use strong wall colours, pale ones wash out to white.
 - SND fx names: boom pop flip cheer coins steps whoosh ding click horn crash pops up sad machine bell squeak crowd down.
 
+- More good models: 112 (hay wall and castle: farm, night, court, things collapsing) and 113 (wheelbarrows of pennies: office counter, call centre, phones, piles of coins).
+- Faces hide behind the subtitles when people stand on the floor and the camera looks high. Fix: look y about 4 to 5.5 at distance 17 to 22, or stand people on a box 1.3 high.
+- After voice.py, run `python3 fixt.py` in the work folder: it repairs subtitle word times that came out in the wrong order.
+
 ## 4. Check, then render
 - `python3 filmN.py stills t1 t2 ...` (max 15) makes st.jpg. LOOK at it. Do at least two sheets covering every line, and four stills in the first 6 seconds. Fix cropped signs, hidden faces, empty frames, clashes with subtitles, signs that give away the ending.
 - From the repo root: `bash studio/make.sh N`. If it stops part way, run it again. Then LOOK at work/epN/check.jpg. To fix one part: delete that clip (each is a sixth of the film) and run make.sh again.

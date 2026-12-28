@@ -1,0 +1,23 @@
+LINES=[
+("a","This man walks into an office, with five wheelbarrows full of pennies."),
+("b","Three hundred thousand pennies. That's as heavy as a big cow."),
+("c","He's just bought two new cars. And he owes three thousand dollars in tax."),
+("d","So he's paying it. In pennies. And somebody has to count them."),
+("e","So they get out the counting machine. It jams."),
+("f","So they count them by hand. For hours. And hours. And hours."),
+("g","Has he gone mad? Is he skint? Nope. This is actually costing him extra."),
+("h","He had to buy the wheelbarrows. And he paid eleven people, to smash the rolls open with hammers."),
+("i","It cost him a thousand dollars. Just to pay his tax, in the most annoying way possible."),
+("j","So why did he do it? See, a few months ago, he had one quick question."),
+("k","So he rings the office. But the call goes to a call centre, hundreds of miles away."),
+("l","So he uses the law, to get the office's real number. He rings it. And they say, this number's not for you."),
+("m","So now he wants the numbers for nine more offices. And they say, no."),
+("n","So he takes them to court. Three times. Over a phone number."),
+("o","And in the end, they give in. They hand him the whole list."),
+("p","And he says, I don't even need them. I was proving a point."),
+("q","But he still had that tax to pay."),
+("r","And he said, if they're going to inconvenience me, I'm going to inconvenience them."),
+("s","This is real. Virginia, twenty seventeen."),
+("t","Next time, just pick up the phone."),
+]
+GAP=dict(a=.5,b=.55,c=.5,d=.55,e=.65,f=.6,g=.55,h=.5,i=.6,j=.5,k=.55,l=.55,m=.55,n=.6,o=.5,p=.6,q=.6,r=.65,s=.55,t=.9)
