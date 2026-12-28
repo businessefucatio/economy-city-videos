@@ -1,0 +1,35 @@
+# How to make an Economy City video (read all of this first)
+Channel: @business.education0. Faceless blocky 3D videos, one continuous camera shot, starring Dave (orange). Male voice, British wording, NO music, sound effects yes. No swearing. Never use the word "huss". 61 to 75 seconds long.
+
+## 1. Pick a true story
+- Read studio/topics.txt. Never repeat a story, even with a new angle.
+- Winning type: ONE person does something that looks stupid, and it turns out he has beaten a bank, company, rule or system (loophole, trick, harmless con, prank with a point). Not company history. Not economics lessons.
+- Look it up on the web. Every number, date and place must be in at least two decent sources. If sources disagree, leave the detail out or say "they say". If a story is a legend, do not use it.
+- Never use: deaths, suicide, abuse, violence, politics, religion, wars, medical claims, children, private people who could be hurt or embarrassed, or anything that works as instructions for a crime or a dangerous stunt. If a stunt is risky, put a "DON'T TRY THIS" sign in. Don't name the person: say "this man" or "this woman". Say "a review website", "a bank": no logos, no copied characters.
+- Mix it up: not two of the same kind (cars, food, banks...) in a row.
+
+## 2. Script (scriptN.py: LINES, GAP, optional PRON)
+Shape that works: 1) the strangest act first, present tense, under 3 seconds, starting "This man..." or "This woman..." 2) two or three more odd details 3) everyone thinks he's stupid / "Does he stop? Nope." 4) NEVER give away the reason before about 60 to 70% of the way 5) "See, ..." reveals the plan 6) it gets bigger 7) "This is real. Place, year." 8) last line is a twist or joke.
+- 22 to 25 short lines, about 210 words. Very simple words, easy for a 12 year old. Numbers written as words. Never padding. Funny.
+- GAP = pause after each line, .45 to .7, last one .9.
+- Run `python3 voice.py N` in the work folder. It prints "total". Must be over 61. Fix any line it reports as failed or estimated by adding the word to PRON = (("word","P H OW N IY M Z"),) in CMU style. Every key and word used by W() in the film must exist in the script.
+
+## 3. Film (filmN.py)
+Copy the closest film in studio/examples and rewrite it. 110 (car funeral) and 111 (fake sign) and 109 (fake restaurant) are the best models. 106 parcels/post, 107 bank/court/paper, 108 airport.
+- Worlds stand along the x axis about 36 apart. K_ is the camera path: (time, C(camera x,y,z, look x,y)). W("key","word") gives the time a word is said, b("key") the time a line starts. pb_(sc,t,when,x,y,z,("TEXT",),colour,width,height,until) pops up a sign. bub = speech bubble. dave(sc, T(x,y,z)@RY(turn), "smirk|happy|shock|flat|angry", pose), civ = other people, CHEER(t), UP. Others: car, telly, sofa, palm, board, conf, puff, bundle, cash, star, phone, cam3, paper, plate, room. Read studio/engine/{one,lib,props,props2,kx,stage}.py for the rest.
+- Something new on screen every 1 to 2 seconds. Mix close and wide. The first frame must already be moving and strange.
+- For every line: one camera key about .25 s before the next line starts (hold), then the next key about .4 s after it starts.
+- At camera distance 20 you only see about 4.7 units left and right of the look point, so signs at most 8.5 wide and centred on the look x; at distance 14 only 3.3. Signs go in the upper third. Subtitles sit 65 to 73% down: keep faces and signs out of there (aim the camera lower to lift them).
+- Never give a label or plate a zero size (crash): scale with S(max(.05,g)). Use strong wall colours, pale ones wash out to white.
+- SND fx names: boom pop flip cheer coins steps whoosh ding click horn crash pops up sad machine bell squeak crowd down.
+
+## 4. Check, then render
+- `python3 filmN.py stills t1 t2 ...` (max 15) makes st.jpg. LOOK at it. Do at least two sheets covering every line, and four stills in the first 6 seconds. Fix cropped signs, hidden faces, empty frames, clashes with subtitles, signs that give away the ending.
+- From the repo root: `bash studio/make.sh N`. If it stops part way, run it again. Then LOOK at work/epN/check.jpg. To fix one part: delete that clip (each is a sixth of the film) and run make.sh again.
+- Do not publish a video you would not be proud of. One good one beats two weak ones.
+
+## 5. Publish to the list
+`python3 studio/publish.py add N --caption "..." --tags "..." --thumb MS --title "..." --story "..."`
+- Caption: under 40 characters, lower case, one emoji, says the odd thing without giving away the twist, and is TRUE. e.g. "what is he doing up there 👷". Tags: exactly 3: #storytime #truestory plus one topic (#money #cars #food #travel). Never #fyp or #viral.
+- YouTube title: under 70 characters, plain and curious. Thumb: a moment in milliseconds that looks strange, with no sign that spoils it.
+- It must print "link 200". This does not post anything: other tasks post it at its time.

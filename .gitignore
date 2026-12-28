@@ -1,0 +1,5 @@
+studio/work/
+studio/engine/kokoro.onnx
+studio/engine/voices.bin
+studio/engine/eng.so
+__pycache__/
