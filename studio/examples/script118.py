@@ -1,0 +1,27 @@
+LINES=[
+("a","This man is paying two bodyguards, to protect him from nobody."),
+("b","He gets photographers too. And their job is to chase him."),
+("c","And two helpers. To walk behind him, and hold clipboards."),
+("d","Is he rich? Nope. He's a student. He's twenty one."),
+("e","Is he in danger? Nope. Only from his own hair."),
+("f","Then one Friday night, he puts on his sunglasses. In the dark."),
+("g","He walks into a big TV building. And he walks straight out the other side."),
+("h","Flash. Flash. Flash."),
+("i","A few people stop. Then a crowd turns up. Then, a really big crowd."),
+("j","Everybody wants a photo with him. He does about three hundred."),
+("x","Hardly anybody asks who he is. They just get their phones out."),
+("k","Then his mate asks the fans. Who is this guy?"),
+("l","Some of them say, he was in Spider Man."),
+("m","He wasn't."),
+("n","Some of them say, they've heard his new song."),
+("o","He hasn't got a song."),
+("p","See, nobody knows who he is. Because he's nobody."),
+("q","He just wanted to find out. If you look famous, will people think you're famous?"),
+("r","And it worked. In one night."),
+("s","No songs. No films. Just some blokes with cameras. And a very serious walk."),
+("t","This is real. New York, twenty twelve."),
+("u","Then he puts the video online. And millions of people watched it."),
+("v","So now, he actually was famous. For not being famous."),
+]
+GAP=dict(x=.6,a=.55,b=.55,c=.6,d=.5,e=.6,f=.6,g=.6,h=.6,i=.6,j=.6,k=.6,l=.5,m=.7,n=.5,o=.7,p=.65,q=.65,r=.6,s=.6,t=.55,u=.6,v=.9)
+PRON=(("online","AO N L AY N"),("mate","M EY T"),("serious","S IH R IY AH S"),("guy","G AY"),("bodyguards","B AA D IY G AA R D Z"),("photographers","F AH T AA G R AH F ER Z"),("clipboards","K L IH P B AO R D Z"),("helpers","HH EH L P ER Z"),("sunglasses","S AH N G L AE S IH Z"),("wasn't","W AA Z AH N T"),("hasn't","HH AE Z AH N T"),("flash","F L AE SH"),("blokes","B L OW K S"),("spider","S P AY D ER"),("cameras","K AE M R AH Z"),("student","S T UW D AH N T"),("tv","T IY V IY"),("internet","IH N T ER N EH T"))

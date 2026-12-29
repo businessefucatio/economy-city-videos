@@ -1,0 +1,27 @@
+LINES=[
+("a","This man gives his phone number to all the people who annoy him."),
+("b","The gas company. The electric company. All of them."),
+("c","And he actually wants them to ring. Yep. The people trying to sell him stuff."),
+("d","Ring ring. It's a stranger. And he's delighted."),
+("e","He doesn't hang up. He tries to keep them talking."),
+("f","For as long as he can."),
+("g","Is he lonely? Is he bored? Does he just really love solar panels?"),
+("h","Nope. He used to hate these calls."),
+("i","Every time he sat down to watch his favourite soap, ring ring."),
+("j","It drove him mad. He just wanted to watch telly."),
+("k","So he spent about ten quid, and he got himself a new phone number."),
+("l","But his mum doesn't get that one. She gets the normal one."),
+("m","See, the new number isn't a normal one. If you ring it, you pay ten pence. Every single minute."),
+("n","And he gets to keep seven pence of it."),
+("o","So every time they annoy him, they're paying him."),
+("p","Keep talking, mate. That's another seven pence."),
+("y","He even tells the companies, this number costs money. And they ring it anyway."),
+("q","In under two years, he made about three hundred quid."),
+("r","From people who wanted his money."),
+("s","This is real. Leeds, twenty thirteen."),
+("t","The phone watchdog wasn't happy. They said, please don't copy him."),
+("u","But now he's got a new problem. They've stopped ringing him so much."),
+("v","Turns out, the best way to stop annoying people, is to send them a bill."),
+]
+GAP=dict(y=.6,a=.55,b=.55,c=.55,d=.55,e=.5,f=.6,g=.6,h=.6,i=.55,j=.6,k=.55,l=.6,m=.6,n=.65,o=.6,p=.6,q=.6,r=.65,s=.55,t=.6,u=.65,v=.9)
+PRON=(("isn't","IH Z AH N T"),("companies","K AH M P AH N IY Z"),("anyway","EH N IY W EY"),("bill","B IH L"),("annoying","AH N OY IH NG"),("delighted","D IH L AY T IH D"),("solar","S OW L ER"),("panels","P AE N AH L Z"),("favourite","F EY V R IH T"),("telly","T EH L IY"),("quid","K W IH D"),("mum","M AH M"),("pence","P EH N S"),("watchdog","W AA CH D AO G"),("leeds","L IY D Z"),("mate","M EY T"),("lonely","L OW N L IY"),("wasn't","W AA Z AH N T"),("doesn't","D AH Z AH N T"),("misses","M IH S IH Z"),("electric","IH L EH K T R IH K"),("annoy","AH N OY"),("soap","S OW P"),("they've","DH EY V"),("they're","DH EH R"),("ringing","R IH NG IH NG"))
