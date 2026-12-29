@@ -1,0 +1,28 @@
+LINES=[
+("a","This man carries a sofa into a shopping centre."),
+("b","Then a rug. Then a telly. Then a massive cupboard."),
+("c","In broad daylight. And nobody stops him."),
+("d","Then he squeezes through a tiny gap, between two walls."),
+("e","And he takes bricks in there. Over two tons of them."),
+("f","Is he a builder? Is he a burglar? Is he just really, really lost?"),
+("g","Nope. He's an artist."),
+("h","And he's building a wall. With a door in it. And a lock."),
+("i","The security guards have no idea."),
+("j","Because behind that door, he's got a secret flat."),
+("k","It's got a sofa. It's got a dining table. It's even got a games console."),
+("l","It hasn't got a toilet. So he uses the one in the shopping centre."),
+("m","See, he and his mates used to have an old mill. It was full of artists."),
+("n","Then developers kicked them all out. To build more shops."),
+("o","So he thinks, fine. You turned our home into shops. I'll turn your shops into a home."),
+("p","The plan was to stay for one week."),
+("q","He kept it going, for four years."),
+("r","He was even planning to put in a bathroom."),
+("s","Then one day, he's showing it to a visitor. And he hears a walkie talkie, outside the door."),
+("t","He gets arrested. He gets six months probation. And he gets banned from the shops."),
+("u","This is real. America. Two thousand and seven."),
+("v","Then somebody made a film about it. And guess where they showed it."),
+("w","Yep. In the cinema, at the same shopping centre."),
+("x","They even let him back in, to watch. But this time, he had to leave the sofa at home."),
+]
+GAP=dict(a=.45,b=.5,c=.55,d=.5,e=.55,f=.55,g=.5,h=.55,i=.55,j=.6,k=.55,l=.6,m=.5,n=.6,o=.65,p=.45,q=.6,r=.6,s=.6,t=.6,u=.5,v=.6,w=.6,x=.9)
+PRON=(("he's","HH IY Z"),("sofa","S OW F AH"),("centre","S EH N T ER"),("rug","R AH G"),("cupboard","K AH B ER D"),("squeezes","S K W IY Z IH Z"),("burglar","B ER G L ER"),("nope","N OW P"),("flat","F L AE T"),("console","K AA N S OW L"),("dining","D AY N IH NG"),("toilet","T OY L AH T"),("mates","M EY T S"),("mill","M IH L"),("developers","D IH V EH L AH P ER Z"),("walkie","W AO K IY"),("talkie","T AO K IY"),("visitor","V IH Z IH T ER"),("probation","P R OW B EY SH AH N"),("arrested","ER EH S T AH D"),("banned","B AE N D"),("cinema","S IH N AH M AH"),("bathroom","B AE TH R UW M"),("yep","Y EH P"),("daylight","D EY L AY T"),("guards","G AA R D Z"),("hasn't","HH AE Z AH N T"),("tons","T AH N Z"))

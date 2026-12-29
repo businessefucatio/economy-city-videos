@@ -1,0 +1,28 @@
+LINES=[
+("a","This man pays his junk mail into the bank."),
+("b","It's a pretend cheque. From an advert. For ninety five thousand dollars."),
+("c","It's even got, non negotiable, printed on it. Which means, nice try."),
+("d","But he sticks it in a cash machine anyway. For a joke."),
+("e","He thinks the bank will have a laugh. And bin it."),
+("f","Then he checks his account. And there's an extra ninety five thousand dollars in it."),
+("g","Does he buy a boat? Does he quit his job? Does he run away to Mexico?"),
+("h","Nope. He doesn't spend a penny."),
+("i","He just waits, for the bank to notice. One week. Two weeks. Three weeks."),
+("j","Nothing. So he asks the bank manager."),
+("x","And the manager says, you're safe to spend it."),
+("k","So he swaps it all for one real cheque."),
+("l","And he locks it in a safe box. Inside the same bank."),
+("m","Then the bank finally notices. And it goes mental."),
+("n","A cash machine eats his card. They freeze his account. And a security man rings him up. Give it back."),
+("o","See, this man had been to the library. And he'd read the law."),
+("p","The bank only had a short time to bounce that cheque. And it missed it."),
+("q","So he says, you can have it back. I just want one thing."),
+("r","A letter. Saying, we made a mistake."),
+("s","They argue about it, for months."),
+("t","But he gets his letter. And he gives it all back."),
+("u","This is real. San Francisco. Nineteen ninety five."),
+("v","Then he turned the whole thing into a stage show. And took it round the world."),
+("w","So he gave back ninety five thousand dollars. And then got paid, to moan about it."),
+]
+GAP=dict(a=.45,b=.5,c=.6,d=.55,e=.55,f=.65,g=.55,h=.6,i=.55,j=.25,x=.6,k=.5,l=.6,m=.55,n=.65,o=.5,p=.65,q=.5,r=.6,s=.5,t=.65,u=.5,v=.6,w=.9)
+PRON=(("cheque","CH EH K"),("he's","HH IY Z"),("he'd","HH IY D"),("junk","JH AH NG K"),("negotiable","N AH G OW SH AH B AH L"),("non","N AA N"),("pretend","P R IY T EH N D"),("advert","AE D V ER T"),("nope","N OW P"),("bin","B IH N"),("mexico","M EH K S IH K OW"),("swaps","S W AA P S"),("mental","M EH N T AH L"),("freeze","F R IY Z"),("library","L AY B R EH R IY"),("bounce","B AW N S"),("argue","AA R G Y UW"),("francisco","F R AE N S IH S K OW"),("san","S AE N"),("moan","M OW N"),("quit","K W IH T"),("dollars","D AA L ER Z"),("rings","R IH NG Z"),("eats","IY T S"),("notices","N OW T IH S IH Z"),("joke","JH OW K"),("sticks","S T IH K S"))
