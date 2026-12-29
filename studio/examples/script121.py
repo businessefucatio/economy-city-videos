@@ -1,0 +1,26 @@
+LINES=[
+("a","This man goes to a theme park every single day. In his work clothes."),
+("b","He walks straight past the roller coasters."),
+("c","He eats a burger. And then he leaves."),
+("d","But at dinner time, he's back. He eats a pizza. And he leaves again."),
+("e","Next day, same thing. And the next day. And the next."),
+("f","He's there so much, all the staff say hello to him."),
+("g","Does he work there? Is he a spy? Is he just really scared of rides?"),
+("h","Nope. He's an engineer. And his office is five minutes down the road."),
+("i","He's fresh out of uni. And he's got loads of student debt."),
+("j","Then a lady at work tells him, she spends fifteen hundred dollars a month, on eating out."),
+("k","And he thinks, nope. I'm not doing that."),
+("l","See, the theme park sells a yearly pass. It's about a hundred and fifty dollars."),
+("m","You get in all year. You get free parking. And you get two meals."),
+("n","Not two meals a year. Two meals, a day."),
+("o","So he kept going back, for seven years."),
+("p","He reckons he's had about two thousand meals. And seven hundred and fifty chicken balls."),
+("q","He says it wasn't very healthy. So later on, he found the salad."),
+("r","But he paid off his debt. He got married. And he bought a house."),
+("s","This is real. California. It was in the news in twenty twenty one."),
+("t","And guess where the house is. Yep. Right near the theme park."),
+("u","He said, as long as they keep changing the menu, I'm happy."),
+("v","Seven years at a theme park. And the scariest thing there, was the chicken balls."),
+]
+GAP=dict(a=.5,b=.5,c=.6,d=.6,e=.55,f=.6,g=.6,h=.6,i=.55,j=.6,k=.6,l=.55,m=.55,n=.65,o=.6,p=.65,q=.6,r=.65,s=.55,t=.65,u=.6,v=.9)
+PRON=(("he's","HH IY Z"),("engineer","EH N JH AH N IH R"),("nope","N OW P"),("scariest","S K EH R IY AH S T"),("scared","S K EH R D"),("chicken","CH IH K AH N"),("balls","B AO L Z"),("dollars","D AA L ER Z"),("theme","TH IY M"),("park","P AA R K"),("uni","Y UW N IY"),("reckons","R EH K AH N Z"),("spy","S P AY"),("coasters","K OW S T ER Z"),("salad","S AE L AH D"),("happy","HH AE P IY"),("menu","M EH N Y UW"),("office","AO F AH S"))

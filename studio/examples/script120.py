@@ -1,0 +1,26 @@
+LINES=[
+("a","This man is building a road. In the middle of a field."),
+("b","He doesn't work for the council. He's a shopkeeper."),
+("c","He's paying for it himself. It costs a hundred and fifty thousand pounds."),
+("d","If it goes wrong, he might have to sell his house."),
+("e","Did he ask the council first? Nope."),
+("f","Ten days later, it's finished. And it's tiny."),
+("g","You could walk down it in five minutes. It starts at one end of a field, and stops at the other."),
+("h","He puts a little hut at each end. And he waits."),
+("i","Everyone thinks, he's lost the plot."),
+("j","But then a car turns up. And the driver gives him two quid. And so does the next one."),
+("k","Soon, it's over a thousand cars a day. Tourists turn up, just to drive on it."),
+("l","Why would anyone pay, to drive across a field?"),
+("m","See, the real road has cracked. The ground is moving. So it's shut, for months."),
+("n","And the way round is fourteen miles. It can take an hour."),
+("o","So he was sat in the pub, and he thought, fine. I'll build one myself."),
+("p","Now, he needs a hundred and fifty thousand cars, to get his money back."),
+("q","And he gets a hundred and sixty three thousand."),
+("r","So he's rich, right? Nope. The road cost a fortune to run. And then the council fixed the real one, a month early."),
+("s","This is real. Near Bath, in England, twenty fourteen."),
+("t","He ended up about ten thousand pounds down."),
+("u","But he said, what's money, when there's been so much love around?"),
+("v","And his road? It's a field again. So it's the only road in England, with no potholes."),
+]
+GAP=dict(a=.5,b=.55,c=.5,d=.6,e=.6,f=.5,g=.55,h=.55,i=.6,j=.55,k=.55,l=.65,m=.55,n=.6,o=.6,p=.5,q=.65,r=.6,s=.5,t=.6,u=.6,v=.9)
+PRON=(("wrong","R AO NG"),("sell","S EH L"),("council","K AW N S AH L"),("shopkeeper","SH AA P K IY P ER"),("he's","HH IY Z"),("lost","L AO S T"),("plot","P L AA T"),("quid","K W IH D"),("tourists","T UH R IH S T S"),("potholes","P AA T HH OW L Z"),("fourteen","F AO R T IY N"),("nope","N OW P"),("huts","HH AH T S"),("hut","HH AH T"),("bath","B AE TH"),("england","IH NG G L AH N D"),("thinks","TH IH NG K S"))
