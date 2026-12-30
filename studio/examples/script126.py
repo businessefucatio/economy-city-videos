@@ -1,0 +1,27 @@
+LINES=[
+("a","This man is building a staircase. In the middle of a park."),
+("b","It's not his park. And he doesn't work there. He's seventy three."),
+("c","His helper is a homeless man, who's working for breakfast, and some cash."),
+("d","Fourteen hours later, it's finished. Eight wooden steps."),
+("e","And the city is not happy."),
+("f","They send an officer. He says, these stairs are against the rules."),
+("g","So they wrap them up in yellow tape. Like a crime scene."),
+("h","Does anybody stop using them? Nope."),
+("i","So why is an old man fighting a whole city, over eight steps?"),
+("j","See, this hill is really steep. And people kept falling down it."),
+("k","One woman broke her wrist. The only thing to hold on to, was a rope."),
+("l","So the city worked out the price of some stairs."),
+("m","At least sixty five thousand dollars. Maybe a hundred and fifty thousand."),
+("n","For stairs! He thought they meant an escalator."),
+("o","So he went to the shop, and bought some wood. And his cost, five hundred and fifty."),
+("p","Now it's all over the news. Even the mayor says the city's price is crazy."),
+("q","But early one morning, the workers turn up. And they rip his stairs out."),
+("r","So he lost, right? Nope."),
+("s","One week later, there's a brand new staircase. Concrete. With a handrail."),
+("t","And the price? Not sixty five thousand. The city says, ten."),
+("u","This is real. Toronto, Canada, twenty seventeen."),
+("v","And when he saw the new stairs, he said, they're fantastic."),
+("w","But mine were better looking."),
+]
+GAP=dict(a=.5,b=.55,c=.55,d=.55,e=.6,f=.5,g=.55,h=.65,i=.65,j=.5,k=.6,l=.45,m=.6,n=.6,o=.6,p=.6,q=.6,r=.6,s=.55,t=.6,u=.5,v=.45,w=.9)
+PRON=(("he's","HH IY Z"),("staircase","S T EH R K EY S"),("nope","N OW P"),("homeless","HH OW M L AH S"),("helper","HH EH L P ER"),("wrist","R IH S T"),("escalator","EH S K AH L EY T ER"),("mayor","M EY ER"),("handrail","HH AE N D R EY L"),("concrete","K AA N K R IY T"),("toronto","T ER AA N T OW"),("wooden","W UH D AH N"),("who's","HH UW Z"),("stairs","S T EH R Z"),("city's","S IH T IY Z"))
