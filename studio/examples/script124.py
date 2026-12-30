@@ -1,0 +1,28 @@
+LINES=[
+("a","This man sends a museum two big pictures. And they're completely empty."),
+("b","No paint. No people. Not even a tiny dot."),
+("c","The museum opens the boxes. And everybody just stares."),
+("d","Did he forget? Did he run out of paint? Is it a cow, in the snow?"),
+("e","Nope. He says, they're finished."),
+("f","So the boss of the museum starts laughing. And he hangs them on the wall."),
+("g","Now people walk in, and stare at nothing."),
+("h","But there's one big problem."),
+("hh","The museum wants to know, where's our sixty thousand pounds?"),
+("i","See, this artist used to make pictures, out of real money."),
+("j","Rows and rows of banknotes, in a frame."),
+("jj","To show how much people earn in a year."),
+("k","The museum wants two of those. So they lend him a mountain of cash, to put inside."),
+("l","He looks at the frames. He looks at the cash. And he has a better idea."),
+("m","So guess what he calls the empty pictures?"),
+("n","Take the money, and run."),
+("o","The museum says, you signed a contract. Give it back."),
+("p","He says, breaking the contract, is the art."),
+("q","So they go to court. And the court says, nice try. Pay it back."),
+("r","But not all of it. He can keep about four and a half thousand pounds."),
+("s","Why? Because the museum really did hang his pictures up. So he gets a fee."),
+("t","This is real. Denmark, twenty twenty one."),
+("u","So he got thousands of pounds, for two pictures of nothing."),
+("v","And you can't even say he tricked them. He wrote it on the label."),
+]
+GAP=dict(a=.5,b=.55,c=.6,d=.6,e=.6,f=.55,g=.6,h=.4,hh=.65,i=.5,j=.4,jj=.55,k=.55,l=.65,m=.55,n=.7,o=.55,p=.65,q=.6,r=.6,s=.55,t=.55,u=.6,v=.9)
+PRON=(("museum","M Y UW Z IY AH M"),("banknotes","B AE NG K N OW T S"),("denmark","D EH N M AA R K"),("contract","K AA N T R AE K T"),("nope","N OW P"),("artist","AA R T IH S T"),("label","L EY B AH L"),("laughing","L AE F IH NG"),("pictures","P IH K CH ER Z"),("stares","S T EH R Z"),("hangs","HH AE NG Z"),("lend","L EH N D"),("tricked","T R IH K T"),("fee","F IY"),("cow","K AW"))

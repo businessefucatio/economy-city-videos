@@ -49,3 +49,6 @@ Copy the closest film in studio/examples and rewrite it. 110 (car funeral) and 1
 - Quick lists ("Is he a...? Is he a...?") need the first camera move about .38 s before the line starts, and the next moves at the word itself, or the first joke is never seen. The camera needs .4 s to arrive anywhere.
 - If voice.py scrambles the word times of a line made of several sentences, split it into two lines.
 - After rendering, a dense sheet helps: ffmpeg -i final.mp4 -vf "fps=2,scale=150:-1,tile=17x8" -frames:v 1 dense.jpg
+- More good models: 124 (empty pictures: museum front, art gallery wall, open safe, banknote pictures, torn contract, court with a judge, cow in snow) and 125 (man posts himself: cut-away box you can see inside, foggy airport, plane take-off, cargo hold, javelin stadium, globe, birthday party, newspaper).
+- The whole camera jump between two far apart worlds takes about .4 s, so start it .38 s early when the first word matters (like "Nope."), and make the thing the sentence is about appear after the jump, not during it.
+- Hold signs above heads: at distance 20 with look y 6, a sign at y 12 to 13 clears the faces; lower ones hide a judge or anyone standing on something high.

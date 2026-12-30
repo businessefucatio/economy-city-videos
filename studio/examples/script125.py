@@ -1,0 +1,28 @@
+LINES=[
+("a","This man climbs into a wooden box. And posts himself to Australia."),
+("b","The box is five foot long. He's over six foot."),
+("c","He's packed a torch, some tins of food, and a smart suit."),
+("d","But it's foggy. So the plane is stuck in London, for about a day."),
+("e","And he's still in the box."),
+("f","When they finally take off, he really needs a wee."),
+("g","So he climbs out, and he goes in a tin. Then he leaves the tin on top of the box."),
+("h","In India, they leave him out in the boiling sun, for hours."),
+("i","So he takes all his clothes off. In the box."),
+("j","Is he a spy? Is he on the run? Does he think he's a parcel?"),
+("k","Nope. He throws javelins."),
+("l","See, he came to England, to try and get into the Olympics."),
+("m","He didn't make it. And now, he's run out of money."),
+("n","But it's nearly his little girl's birthday. On the other side of the world."),
+("o","He can't pay for a plane ticket."),
+("p","But with a parcel, you can pay at the other end."),
+("q","So his friend builds him a box. And he becomes the parcel."),
+("r","More than two days later, he lands in Australia. He puts on his suit, and he sneaks out."),
+("s","And the bill for the parcel? He never paid it."),
+("t","This is real. Nineteen sixty four."),
+("u","He even gets home in time for the birthday."),
+("v","But he forgot one thing. He never told his friend, that he was still alive."),
+("w","So his friend panics, and tells a newspaper. And now, the whole world knows."),
+("x","Worst parcel ever. It even weed on the way."),
+]
+GAP=dict(a=.45,b=.55,c=.5,d=.5,e=.6,f=.5,g=.65,h=.5,i=.65,j=.55,k=.6,l=.5,m=.55,n=.6,o=.45,p=.6,q=.65,r=.6,s=.65,t=.5,u=.6,v=.65,w=.6,x=.9)
+PRON=(("australia","AO S T R EY L Y AH"),("parcel","P AA R S AH L"),("wee","W IY"),("weed","W IY D"),("tin","T IH N"),("tins","T IH N Z"),("torch","T AO R CH"),("foggy","F AA G IY"),("javelins","JH AE V AH L IH N Z"),("olympics","OW L IH M P IH K S"),("spy","S P AY"),("nope","N OW P"),("posts","P OW S T S"),("climbs","K L AY M Z"),("panics","P AE N IH K S"),("sneaks","S N IY K S"),("india","IH N D IY AH"),("packed","P AE K T"),("suit","S UW T"),("england","IH NG G L AH N D"),("wooden","W UH D AH N"),("boiling","B OY L IH NG"))
