@@ -55,3 +55,7 @@ Copy the closest film in studio/examples and rewrite it. 110 (car funeral) and 1
 - More good models: 126 (park stairs: hill with a brown cut side, stairs that build, get taped off, fly apart and turn to concrete, coloured house row, escalator, calculator, news studio) and 127 (football team photo: packed stadium stand, team in two rows, stewards, stadium gate, cricket, tennis rally, podium, framed photo).
 - dog() is a HOT DOG. For a real dog use pup(sc, m, t, size). The grey city towers wash out to white behind outdoor scenes: use the coloured house row (house2 in film126) or a crowd stand instead.
 - Folded arms: use FOLD and arms() from film127, normal poses cannot cross the arms. To follow someone walking, override CAM for those seconds as film127 does.
+- More good models: 128 (bike crashes: brick street with bike lane, bicycle, ride(), crash() that throws Dave over things, BONK sign that stays centred on the camera, truck, taxi, police car, mayor) and 129 (roof letters: flat roof, inside a plane cabin with windows, town seen from above built as a wall with flatL / upL pixel letters, UFO, council desk, Sydney).
+- fill() in film128 and film129 puts a street between the worlds, so camera moves never cross empty grey space. Copy it, and start moves about .3 s before the line.
+- The camera passes through every world that lies between two others: put the big reveal world where no earlier jump crosses it, or blank it.
+- Two video renders at once are slow: write the next film while the first one renders in the background.
