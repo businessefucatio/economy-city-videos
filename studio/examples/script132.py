@@ -1,0 +1,26 @@
+LINES=[
+("a","This man is paying for his lunch, with a drawing."),
+("b","He drew a banknote, with a pen. And he only did one side."),
+("c","And he's not even hiding it. He says, this isn't money. I drew it."),
+("d","But I think it's worth ten pounds. Deal?"),
+("e","Lots of people tell him to get lost."),
+("f","But some people say yes. And they even give him change. Real change."),
+("g","So he pays for his dinner like this. He even pays his rent."),
+("h","Has he lost the plot? Does he stop? Nope."),
+("i","And it gets weirder. Rich collectors want to buy his drawings."),
+("j","And he says no. He won't sell them. He'll only spend them."),
+("k","Hang on. So how does he make any money?"),
+("l","See, he's not selling a drawing. He's selling a treasure hunt."),
+("m","He keeps the receipt, and the change. And he sells those, to a collector."),
+("n","The receipt says where the drawing is. So the collector runs straight to the cafe,"),
+("o","and tries to buy it off the waiter. For a lot more than ten pounds."),
+("p","So everybody wins. Except the bank."),
+("q","The Bank of England takes him to court. For copying its money."),
+("r","And the jury says, not guilty. It only takes them a few minutes."),
+("s","This is real. London, nineteen eighty seven."),
+("t","They say, one of his drawings later sold for four hundred and twenty thousand dollars."),
+("u","And the bank? It started printing a tiny copyright sign, on its money."),
+("v","So find a British banknote, and look really closely. They say, that's because of him."),
+]
+GAP=dict(a=.5,b=.55,c=.5,d=.65,e=.5,f=.6,g=.55,h=.65,i=.5,j=.6,k=.65,l=.65,m=.55,n=.25,o=.65,p=.65,q=.55,r=.6,s=.55,t=.6,u=.55,v=1.0)
+PRON=(("banknote","B AE NG K N OW T"),("collectors","K AH L EH K T ER Z"),("collector","K AH L EH K T ER"),("receipt","R IH S IY T"),("cafe","K AE F EY"),("waiter","W EY T ER"),("copyright","K AA P IY R AY T"),("nope","N OW P"),("jury","JH UH R IY"),("weirder","W IH R D ER"),("treasure","T R EH ZH ER"),("hunt","HH AH N T"),("drawing","D R AO IH NG"),("drawings","D R AO IH NG Z"),("rent","R EH N T"),("guilty","G IH L T IY"),("copying","K AA P IY IH NG"),("british","B R IH T IH SH"),("closely","K L OW S L IY"),("england","IH NG G L AH N D"),("tiny","T AY N IY"))

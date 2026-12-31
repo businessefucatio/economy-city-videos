@@ -62,3 +62,6 @@ Copy the closest film in studio/examples and rewrite it. 110 (car funeral) and 1
 - More good models: 130 (trousers on animals: horse, cow, cat and dog with pants() that can be pulled up, farm, club hall, White House, control room with screens) and 131 (new name: giant letters that fall when hit, passport, plane ticket, giant keyboard, weighing scales, jail).
 - Do not build a film around one artist's own sculpture, painting or a film character: we would have to redraw it. (The Oxford roof shark was left out for this.)
 - The film font has no arrow symbols: they come out as an empty box.
+- More good models: 132 (pays with drawings of money: cafe with counter, hand drawn note dnote() that draws itself, till, treasure map, receipt, running collector on a moving street, sad bank with a face, court and jury, printing press, magnifying glass) and 133 (adverts on faces: painted faces with P2(..., ad), two men in every scene, bathroom, skiing, sky dive, circus, university, website calendar, globe with emails).
+- Arms straight up in front of a face hide it: use la=(2.8,-.28,.1), ra=(2.8,-.28,.1) (minus means the raised arm leans outwards). Dave's cap brim hides anything written on his forehead: leave the cap off there.
+- items.py is not loaded by default: from items import hous (house prop).
