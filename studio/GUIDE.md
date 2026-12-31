@@ -59,3 +59,6 @@ Copy the closest film in studio/examples and rewrite it. 110 (car funeral) and 1
 - fill() in film128 and film129 puts a street between the worlds, so camera moves never cross empty grey space. Copy it, and start moves about .3 s before the line.
 - The camera passes through every world that lies between two others: put the big reveal world where no earlier jump crosses it, or blank it.
 - Two video renders at once are slow: write the next film while the first one renders in the background.
+- More good models: 130 (trousers on animals: horse, cow, cat and dog with pants() that can be pulled up, farm, club hall, White House, control room with screens) and 131 (new name: giant letters that fall when hit, passport, plane ticket, giant keyboard, weighing scales, jail).
+- Do not build a film around one artist's own sculpture, painting or a film character: we would have to redraw it. (The Oxford roof shark was left out for this.)
+- The film font has no arrow symbols: they come out as an empty box.
